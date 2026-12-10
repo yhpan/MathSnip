@@ -1,0 +1,59 @@
+<Window x:Class="MathSnip.Views.FormulaEditorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="LaTeX 详细编辑"
+        Width="660"
+        Height="380"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="CanResize"
+        Background="#F8FAFC">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="编辑公式 LaTeX 代码（保存后将自动同步更新所有复制格式与渲染预览）："
+                   FontSize="13"
+                   Foreground="#334155"
+                   Margin="0,0,0,10" />
+
+        <TextBox x:Name="LatexBox"
+                 Grid.Row="1"
+                 FontFamily="Consolas, Cascadia Mono, monospace"
+                 FontSize="14"
+                 AcceptsReturn="True"
+                 TextWrapping="Wrap"
+                 VerticalScrollBarVisibility="Auto"
+                 Padding="10"
+                 BorderBrush="#CBD5E1"
+                 BorderThickness="1"
+                 Background="White" />
+
+        <StackPanel Grid.Row="2"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Margin="0,12,0,0">
+            <Button Content="复制当前内容"
+                    Padding="14,7"
+                    Margin="0,0,8,0"
+                    Background="#F1F5F9"
+                    BorderBrush="#CBD5E1"
+                    Click="CopyBtn_Click" />
+            <Button Content="取消"
+                    Padding="16,7"
+                    Margin="0,0,8,0"
+                    Background="White"
+                    BorderBrush="#CBD5E1"
+                    Click="CancelBtn_Click" />
+            <Button Content="应用修改"
+                    Padding="18,7"
+                    Background="#0F766E"
+                    Foreground="White"
+                    BorderThickness="0"
+                    FontWeight="SemiBold"
+                    Click="ApplyBtn_Click" />
+        </StackPanel>
+    </Grid>
+</Window>

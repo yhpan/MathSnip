@@ -1,0 +1,34 @@
+# Build & publish artifacts
+bin/
+obj/
+publish/
+out/
+*.exe
+*.dll
+*.pdb
+
+# Portable user data, secrets, and local screenshots (NEVER commit!)
+data/
+**/data/
+config.json
+history.json
+images/
+webview2/
+
+# Large local ONNX weights (downloaded on demand by user)
+rapid_latex_ocr/
+*.onnx
+!Models/
+!Models/*.cs
+
+# Visual Studio / Rider / VS Code / OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
